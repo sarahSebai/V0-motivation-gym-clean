@@ -19,7 +19,7 @@ const programs = [
       "Exercices adaptés à ta morphologie et à ton niveau",
       "Accès au groupe privé motivation & conseils",
     ],
-    price: "180€",
+    price: "50€",
     popular: false,
   },
   {
@@ -39,7 +39,7 @@ const programs = [
       "Accès au groupe privé motivation & conseils",
       "Cadre structuré et suivi renforcé pour maximiser les résultats",
     ],
-    price: "280€",
+    price: "60€",
     popular: true,
   },
   {
@@ -56,7 +56,7 @@ const programs = [
       "Adaptation du programme selon l'évolution",
       "Suivi, motivation et échanges à distance",
     ],
-    price: "150€",
+    price: "50€",
     popular: false,
   },
 ]
